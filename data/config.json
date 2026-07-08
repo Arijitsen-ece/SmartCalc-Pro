@@ -1,0 +1,8 @@
+{
+  "app_name": "SmartCalc Pro",
+  "version": "1.0.0",
+  "theme": "dark",
+  "default_angle_mode": "Degree",
+  "default_decimal_precision": 6,
+  "max_history_records": 500
+}
